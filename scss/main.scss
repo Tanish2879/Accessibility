@@ -1,7 +1,5 @@
 @use "./variables";
 @use "./mixins";
-// @import "./functions";
-
 @use "./base";
 @use "./components";
 @use "./header";
@@ -49,9 +47,7 @@
 .media-video video {
     width: 100%;
     max-width: 800px;
-
     display: block;
-
     margin-bottom: 15px;
 }
 
@@ -62,21 +58,18 @@
 
 .media-video p{
     color: #b5b8c2;
-
     font-size: 14px;
     line-height: 1.6;
 }
 
 .media-audio p {
     color: #b5b8c2;
-
     font-size: 14px;
     line-height: 1.6;
 }
 
 .media-infographic figcaption {
     color: #b5b8c2;
-
     font-size: 14px;
     line-height: 1.6;
 }
